@@ -1,0 +1,1 @@
+import{b as e,j as r}from"./index-qPjgBLUO.js";import{H as a}from"./HeritageMapPage-Btnu_885.js";import"./heritageMapService-CI_Fgh18.js";import"./map-pin-giVppg9L.js";import"./search-scGFrMJ5.js";function n(){const{siteId:t}=e();return r.jsx(a,{initialSelectedVillageId:t,showBackButton:!0})}export{n as MapSelectedPage};

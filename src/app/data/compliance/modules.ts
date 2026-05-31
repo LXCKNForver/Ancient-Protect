@@ -1,0 +1,62 @@
+import type { ComplianceModule } from "../../types/compliance";
+
+export const complianceModules: ComplianceModule[] = [
+  {
+    id: "repair",
+    title: "文物修缮合规",
+    shortTitle: "文物修缮合规",
+    scene: "古建需要维修、保养、抢险",
+    basis: "《文物保护法》第21条",
+    status: "available",
+    questionCount: 20,
+    totalScore: 100,
+  },
+  {
+    id: "reuse",
+    title: "文物活化利用（商业）",
+    shortTitle: "文物活化利用",
+    scene: "将文保建筑改造为民宿、商铺、展示空间",
+    basis: "《文物保护法》第23、26条",
+    status: "comingSoon",
+  },
+  {
+    id: "control-zone",
+    title: "建设控制地带开发",
+    shortTitle: "建设控制地带开发",
+    scene: "在文保周边新建、改建、环境整治",
+    basis: "《文物保护法》第18、19条",
+    status: "comingSoon",
+  },
+  {
+    id: "village-risk",
+    title: "古村落文保风险排查",
+    shortTitle: "古村落文保风险排查",
+    scene: "全面排查村落级文物安全隐患、灾害风险",
+    basis: "《文物保护法》第15条",
+    status: "comingSoon",
+  },
+  {
+    id: "investment",
+    title: "投资风险评估",
+    shortTitle: "投资风险评估",
+    scene: "计划投资古村落文旅项目，评估可行性",
+    basis: "《企业投资项目核准和备案管理条例》",
+    status: "comingSoon",
+  },
+  {
+    id: "property-transfer",
+    title: "产权流转与纠纷处理",
+    shortTitle: "产权流转与纠纷处理",
+    scene: "买卖、租赁、继承、抵押、权属争议",
+    basis: "《文物保护法》第25条、《民法典》",
+    status: "comingSoon",
+  },
+  {
+    id: "supervision",
+    title: "日常监管与违法应对",
+    shortTitle: "日常监管与违法应对",
+    scene: "被举报、被处罚、需日常合规管理",
+    basis: "《文物保护法》第66、77条",
+    status: "comingSoon",
+  },
+];

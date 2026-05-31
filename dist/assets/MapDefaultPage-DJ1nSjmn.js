@@ -1,0 +1,1 @@
+import{j as r}from"./index-CXKOf52u.js";import{H as t}from"./HeritageMapPage-CNonHlGG.js";import"./heritageMapService-CI_Fgh18.js";import"./map-pin-DxGe2kwK.js";import"./search-p9Igw6cZ.js";function m(){return r.jsx(t,{})}export{m as MapDefaultPage};
